@@ -77,11 +77,3 @@ AirQualityMonitoringSystem/
 - To enable location-based city and country detection, you can use the IPInfo API.
 - Without the token, location detection is disabled by default.
 
-
-## Contact
-
-For questions, feedback, or contributions, please contact:
-
-**Email**: anooshakhalid999@gmail.com  
-**Institution**: NED University of Engineering & Technology  
-**Department**: Computer Systems Engineering
